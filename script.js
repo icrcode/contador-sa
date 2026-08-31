@@ -1,5 +1,5 @@
 // Data final de entrega
-const finalDate = new Date("2025-11-30T00:00:00").getTime(); // Altere para a data de entrega desejada
+const finalDate = new Date("2026-11-11T00:00:00").getTime(); // Altere para a data de entrega desejada
 
 // Atualiza o contador a cada 1 milissegundo
 const interval = setInterval(function() {
